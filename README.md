@@ -30,3 +30,7 @@ git add <arquivo>       # Adiciona arquivos ao staging
 git commit -m "mensagem" # Salva as alterações com uma mensagem
 git push                # Envia as alterações para o repositório remoto
 git pull                # Atualiza o repositório local com as mudanças do remoto
+
+## O que é GitLab?
+
+O **GitLab** é uma plataforma web para hospedagem de repositórios Git, semelhante ao GitHub, mas com foco em integração contínua (CI/CD) e DevOps. Ele permite gerenciar projetos, colaborar com equipes, automatizar pipelines de desenvolvimento e pode ser utilizado tanto na nuvem quanto instalado em servidores próprios, oferecendo maior controle e privacidade sobre os dados.
